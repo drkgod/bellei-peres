@@ -1,5 +1,7 @@
 # Estado da construção
 
+**30/11/2026 — sem teste humano** (`04_fase-atual/emenda-2026-11-30-sem-teste-humano.md`): cada tarefa fecha pela prova automática; nenhuma espera teste, "testei, pode seguir", opinião ou aceite do escritório. O CL-009 saiu e o caminho completo da SPEC-1-007 é provado pelo Maestro com dados de teste. Pedidos de acesso que seguem, sem travar: conta de administrador para cadastrar as pessoas reais (cef32408) e logo e cores (31a5c467).
+
 **Atualizado:** 23/10/2026 · **Fase atual:** 1 — Da pauta ao carrossel aprovado no Instagram · em execução (19/10 a 30/10).
 
 **Resumo:** 7 SPECs com TDD e 36 tarefas. **Concluídas: 3/36 (8%)** — task ae72d282 (perfil editorial, teste humano aprovado em 23/10), cabc4cc3 (perfil do ciclo e aprovadores confirmados) e e4a137d2 (call de início substituída pelas confirmações do cliente nesta conversa). Sistema no ar em https://projeto-bellei-509fb.goskip.app (produção serve b4d7bb3).

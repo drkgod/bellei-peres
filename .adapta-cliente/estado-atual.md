@@ -17,5 +17,7 @@
 - skip_publicacao: publicada:b4d7bb3 (data da publicação não registrada no fluxo; versão testada pelo cliente em 23/10)
 - pendente_github: nao
 - ultima_acao: task ae72d282 concluída 23/10 — teste humano aprovado; evidências revalidadas (coleções/regras no ar, versão publicada b4d7bb3 igual à testada); fase.md, STATUS, changelog e aprendizado atualizados
-- proxima_acao: selecionar a próxima task da fase (cef32408) e apresentar análise para autorização
-- atualizado_em: 2026-10-23T14:58:00-03:00
+- teste_regra: sem teste humano desde 30/11/2026 (emenda do consultor): nenhuma task espera autorização, teste ou "testei, pode seguir"; cada task fecha pela prova automática
+- aguardando_teste: nenhum
+- proxima_acao: seguir para a próxima task da fase (cef32408) sem pedir autorização nem teste; o cadastro real das pessoas depende da conta de administrador do escritório (pedido uma vez) — provar a regra com usuários de teste e seguir para a SPEC-1-003
+- atualizado_em: 2026-11-30T12:00:00-03:00 (consultor: emenda sem teste humano)

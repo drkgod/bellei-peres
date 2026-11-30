@@ -122,8 +122,12 @@ O administrador abre a tela **Configuração**, vê o perfil do Instagram do pri
 | id pendente | Cadastrar o perfil editorial com público, áreas e temas vedados | SPEC-1-001 | CA-1-01, CA-1-02 | GREEN 1–2 e REGRESSÃO (bordas do perfil) | perfil real na versão 1 e histórico | projeto criado |
 | id pendente | Cadastrar os usuários e marcar quem pode aprovar | SPEC-1-001 | CA-1-03 | RED e GREEN 3 | tela Usuários e recusa 403 | lista confirmada |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |

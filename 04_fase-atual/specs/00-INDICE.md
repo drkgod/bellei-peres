@@ -11,7 +11,9 @@
 | [SPEC-1-004](spec-1-004-geracao-de-carrossel-e-legenda.md) | Geração do carrossel e da legenda | CA-1-12 a CA-1-15 | nativo da plataforma | 1-002, 1-003 |
 | [SPEC-1-005](spec-1-005-revisao-e-aprovacao.md) | Revisão e aprovação | CA-1-16 a CA-1-19 | nativo da plataforma | 1-001, 1-004 |
 | [SPEC-1-006](spec-1-006-registro-de-publicacao-e-calendario.md) | Registro de publicação e calendário | CA-1-20 a CA-1-22 | nativo da plataforma | 1-005 |
-| [SPEC-1-007](spec-1-007-primeiro-carrossel-real-e-aceite.md) | Primeiro carrossel real publicado e aceite da fase | CA-1-23 a CA-1-25 (teste humano CL-009) | reuso | 1-001 a 1-006 |
+| [SPEC-1-007](spec-1-007-primeiro-carrossel-real-e-aceite.md) | Primeiro carrossel real publicado e aceite da fase | CA-1-23 e CA-1-24 (CA-1-25 e CL-009 saíram em 30/11) | reuso | 1-001 a 1-006 |
+
+**Teste do cliente:** não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). Cada tarefa fecha pela prova automática da SPEC; nenhuma espera teste, "testei, pode seguir" ou aprovação de entrega do escritório.
 
 **Ordem de execução:** 1-001 → 1-003 (prova de conexão até 21/10) → 1-002 → 1-004 → 1-005 → 1-006 → 1-007.
 

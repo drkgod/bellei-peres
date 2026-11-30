@@ -120,20 +120,20 @@ tarefas que já têm um.
     > Calendário por perfil com os posts publicados (com link) e as peças prontas com data prevista; o sistema não publica nem agenda nada sozinho.
     > Ref.: SPEC-1-006 · CA-1-22 · prova: GREEN 2.
 - [ ] Publicar o primeiro carrossel real pelo sistema @"Bellei e Peres" !30/10/2026  <!-- id:06fd5841-53b8-44d3-8e04-efb0a0d5b7b4 -->
-  > Prova final da fase: uma pauta real do escritório vira carrossel publicado no Instagram, passando por devolução e aprovação, com os testes de erro repetidos e o aceite do consultor.
-  > Pronto quando: o post está no ar com o link registrado, a regressão passou e o escritório contou o que achou. Ref.: SPEC-1-007 · CA-1-23 a CA-1-25.
+  > Prova final da fase, pelo Maestro: o caminho completo (pauta, texto e imagens, devolução, aprovação, registro do link e calendário) com dados de teste e os testes de erro repetidos. Sem teste humano (emenda de 30/11/2026).
+  > Pronto quando: o caminho completo e a regressão passam na prova automática. O primeiro post real é uso do escritório e não trava a fase. Ref.: SPEC-1-007 · CA-1-23 e CA-1-24.
   - [ ] Fazer o caminho completo com uma pauta real @"Bellei e Peres" !29/10/2026  <!-- id:00678cda-66ba-441c-8254-37b1898b4ae5 -->
-    > Registrar a pauta real, gerar texto e imagens, devolver uma vez com comentário, aprovar a nova versão, publicar no Instagram e registrar o link no calendário.
+    > Emenda de 30/11/2026 (sem teste humano): o Maestro faz o caminho com uma pauta de teste e revisores de teste, no navegador automatizado: gerar texto e imagens, devolver uma vez com comentário, aprovar a nova versão e registrar um link de teste no calendário. A pauta real e o post real são uso do escritório, quando quiser.
     > Ref.: SPEC-1-007 · CA-1-23 · prova: RED e GREEN.
   - [ ] Repetir os testes de erro da fase @"Bellei e Peres" !29/10/2026  <!-- id:c3f8d767-34ca-457c-b1f9-c0550cb5fbd8 -->
     > Repetir as provas de erro de cada parte (pronto sem aprovação, troca de público, reabrir descartada, erro de publicação, falha do Maestro e busca de senhas) e anotar o resultado no relatório da fase.
     > Ref.: SPEC-1-007 · CA-1-24 · prova: REGRESSÃO · evidência: relatorio.md.
-  - [ ] Contar o que gostaram e o que não gostaram do sistema @"Bellei e Peres" !29/10/2026  <!-- id:63a8fb24-2e18-41fd-8584-401ba3ac9b01 -->
-    > Frederico e quem aprova revisam o carrossel real e escrevem no grupo ou nesta tarefa o que gostaram e o que não gostaram (texto, visual e facilidade de uso).
-    > Ref.: SPEC-1-007 · CA-1-25 · teste humano CL-009.
+  - [x] Contar o que gostaram e o que não gostaram do sistema @"Bellei e Peres" !29/10/2026  <!-- id:63a8fb24-2e18-41fd-8584-401ba3ac9b01 -->
+    > Dispensada em 30/11/2026: sem teste humano (emenda do consultor). Era o teste humano CL-009. Opinião que o escritório mandar por conta própria vira sinal para emenda.
+    > Ref.: SPEC-1-007 · CA-1-25 (saiu).
   - [ ] Revisar as evidências e dar o aceite da fase @"Rodrigo Santos" !30/10/2026  <!-- id:cfaad3da-6ff7-4882-aeb8-f1253826eba0 -->
-    > O consultor confere o relatório, o link do post e as capturas de cada parte e registra o aceite ou o que precisa voltar para ajuste.
-    > Ref.: SPEC-1-007 · CA-1-25 (aceite).
+    > O consultor confere o relatório e as capturas de cada parte e registra o que precisa voltar para ajuste. Não depende de teste nem de opinião do escritório e não trava o Maestro (emenda de 30/11/2026).
+    > Ref.: SPEC-1-007 · relatório.
   - [ ] Fazer a call de fechamento da Fase 1 @"Rodrigo Santos" !30/10/2026  <!-- id:47cfe900-af31-4b57-816f-8f7674c267c7 -->
-    > Call de demonstração com o escritório para fechar a Fase 1 e decidir a passagem para a próxima etapa.
-    > Ref.: SPEC-1-007 · CA-1-23 a CA-1-25 (decisão de fechamento).
+    > Call de demonstração com o escritório para fechar a Fase 1 e decidir a passagem para a próxima etapa. Não é teste nem aceite do escritório (emenda de 30/11/2026).
+    > Ref.: SPEC-1-007 · CA-1-23 e CA-1-24 (decisão de fechamento).

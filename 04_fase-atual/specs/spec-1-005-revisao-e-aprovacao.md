@@ -119,8 +119,12 @@ a tentativa de marcar “pronto” sem aprovação é recusada.
 | id pendente | Devolver com comentário e gerar a nova versão | SPEC-1-005 | CA-1-17, CA-1-19 | GREEN 2–4, REGRESSÃO (decisão dupla, comentário ausente) | duas versões e duas decisões | lista funcionando |
 | id pendente | Bloquear “pronto para publicar” sem aprovação | SPEC-1-005 | CA-1-18 | RED e REGRESSÃO (400 e 403) | recusas registradas | validação no backend |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |

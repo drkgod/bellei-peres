@@ -125,8 +125,12 @@ duas a três linhas, área, público e o link da fonte — sem link, deixar vazi
 | id pendente | Pedir sugestões de pauta ao Maestro | SPEC-1-002 | CA-1-05, CA-1-07 | GREEN 5 e REGRESSÃO (tema vedado, resultado repetido) | três sugestões com fonte ou “a validar” | fila da SPEC-1-003 funcionando |
 | id pendente | Priorizar, descartar e reabrir pautas com motivo | SPEC-1-002 | CA-1-06 | RED (parte 2), GREEN 2–4, REGRESSÃO (reabrir sem permissão) | histórico do item | pauta registrada |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |

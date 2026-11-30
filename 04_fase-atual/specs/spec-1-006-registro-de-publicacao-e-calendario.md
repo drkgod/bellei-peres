@@ -116,8 +116,12 @@ com o motivo.
 | id pendente | Registrar um erro de publicação e voltar o item para “pronto” | SPEC-1-006 | CA-1-21 | GREEN 3, REGRESSÃO (arquivar pronto) | histórico com a publicação com erro | item publicado de teste |
 | id pendente | Ver as publicações no calendário | SPEC-1-006 | CA-1-22 | GREEN 2 | calendário filtrado por perfil | publicação registrada |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |

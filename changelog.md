@@ -68,3 +68,14 @@ conta inexistente com mensagem de erro adequada.
 - Retomada do ciclo: task cef32408 (cadastrar usuários e marcar quem pode aprovar) selecionada e
   analisada (`.adapta-cliente/analises/cef32408.md`); parada real: o cadastro das pessoas reais
   exige a conta de administrador do cliente (passos entregues na conversa de 23/10).
+
+## 30/11/2026 — Fase 1 sem teste humano (emenda do consultor)
+
+- [CONSULTORIA] Pedido do Rodrigo: nenhuma tarefa ou SPEC espera teste, "testei, pode seguir",
+  opinião ou aceite do escritório. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md`.
+- `AGENTS.md`: sai a regra de pedir teste humano e só marcar `[x]` depois dele; as tarefas seguem em
+  sequência, sem autorização entre elas.
+- SPECs 1-001 a 1-006 ganham `## Teste do cliente: Não se aplica`. Na SPEC-1-007 saem o CL-009 e o
+  CA-1-25; o caminho completo (CA-1-23) passa a ser provado pelo Maestro com pauta, revisores e link de
+  teste. A tarefa "Contar o que gostaram e o que não gostaram" (63a8fb24) foi marcada `[x]` como dispensada.
+- Estado do agente: `aguardando_teste` vazio; próxima tarefa cef32408 sem pedir autorização.

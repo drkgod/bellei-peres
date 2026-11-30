@@ -138,8 +138,12 @@ outra ferramenta paga.”
 | id pendente | Reprocessar um item bloqueado sem duplicar | SPEC-1-003 | CA-1-10 (reprocessar) | REGRESSÃO (prazo, reprocessar, resultado repetido, assunção dupla) | tentativa 2 sem duplicidade | item bloqueado de teste |
 | id pendente | Conferir que nenhuma senha ou chave aparece no sistema | SPEC-1-003 | CA-1-11 | RED (sem token) e REGRESSÃO (busca de segredos) | registro da busca sem ocorrências | rotas no ar |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |

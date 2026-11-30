@@ -134,8 +134,12 @@ identificáveis e sem marcas de terceiros.
 | id pendente | Gerar as imagens do carrossel com a marca do escritório | SPEC-1-004 | CA-1-13 | GREEN 1, 3 e 4 (imagens), REGRESSÃO (sem kit, reenvio) | imagens baixadas | texto gerado; kit cadastrado |
 | id pendente | Testar a troca de público numa nova geração | SPEC-1-004 | CA-1-15 | REGRESSÃO (troca de público) | duas versões com públicos diferentes | versão gerada |
 
+## Teste do cliente
+
+Não se aplica (emenda de 30/11/2026, `../emenda-2026-11-30-sem-teste-humano.md`). A SPEC fecha pela prova automática do TDD (RED, GREEN e REGRESSÃO), feita pelo Maestro com itens e usuários de teste e registrada em `05_entregas/`. Nenhuma tarefa espera teste, "testei, pode seguir" ou aprovação de entrega do escritório. O que só o escritório pode fazer (conta de administrador, logo e cores, convite aceito) é pedido uma vez e não trava as outras tarefas.
+
 ## Emendas
 
 | Data | Origem do sinal | Micro-spec/task | Motivo |
 |---|---|---|---|
-| | | | |
+| 30/11/2026 | consultor (pedido do Rodrigo): sem teste humano | seção `## Teste do cliente` | sem teste humano; a SPEC fecha pela prova automática. Detalhes em `04_fase-atual/emenda-2026-11-30-sem-teste-humano.md` |
